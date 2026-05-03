@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pillow
+torch
+torchvision
+transformers
+timm
+accelerate
+opencv-python
+numpy
+transformers
+torch
+pillow
